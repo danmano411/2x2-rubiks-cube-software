@@ -1,5 +1,13 @@
 # 2x2 Rubik's Cube Solver
 
+Developed a 2×2 Rubik's Cube solver in CMU CS Academy using bidirectional breadth-first search to efficiently find solution paths. Designed a visual interface that animates rotations and allows users to input any scrambled cube state and step through the solve sequence move by move.
+
+## Credits
+
+The solving algorithm, cube state logic, and visual interface in `solving_software.py` were written entirely by Dan Mano as a CMU CS Academy final project.
+
+Claude (Anthropic) assisted with the local development setup only — configuring the `uv` project, installing `cmu-graphics` from PyPI, wiring up the entry point, and writing this README — so the project could run outside the CMU CS Academy platform in VS Code.
+
 ## Prerequisites
 
 - **Python 3.12+**
