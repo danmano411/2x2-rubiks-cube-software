@@ -4,7 +4,7 @@
 
 # bidirectional bfs algorithm
 # dummed down to a 2x2 because of python memory limits
-from cmu_graphics import runApp, drawLabel, drawPolygon, drawRegularPolygon, drawLine, drawRect  # type: ignore[attr-defined]
+from cmu_graphics import *  # noqa: F403  # type: ignore[wildcard-import] — framework requires wildcard to inject app into module globals
 import math
 import copy
 from collections import deque
