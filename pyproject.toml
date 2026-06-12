@@ -1,0 +1,12 @@
+[project]
+name = "2x2rubikscube"
+version = "0.1.0"
+description = "Interactive 2x2 Rubik's Cube solver using bidirectional BFS, visualized with CMU Graphics"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cmu-graphics>=1.1.48",
+]
+
+[project.scripts]
+rubiks = "main:main"
